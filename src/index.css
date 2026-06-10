@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========== GLOBAL ========== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, #EBF4FF 0%, #DBEAFE 30%, #EFF6FF 70%, #F0F8FF 100%);
+  min-height: 100vh;
+}
+
+/* ========== PAGE BACKGROUND ========== */
+.page-bg {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #EBF4FF 0%, #DBEAFE 30%, #EFF6FF 70%, #F0F8FF 100%);
+  overflow: hidden;
+}
+
+
+/* ========== CUSTOM SCROLLBAR ========== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* ========== PROGRESS RING ========== */
+.progress-ring-circle {
+  transition: stroke-dashoffset 0.15s ease-out;
+  transform-origin: center;
+}
+
+/* ========== GLASSMORPHISM CARD ========== */
+.glass-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* ========== FORM INPUTS ========== */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+/* ========== DASHED PATH ANIMATION ========== */
+.dashed-animate {
+  stroke-dasharray: 8 8;
+  animation: dashMove 15s linear infinite;
+}
+@keyframes dashMove {
+  to { stroke-dashoffset: -500; }
+}

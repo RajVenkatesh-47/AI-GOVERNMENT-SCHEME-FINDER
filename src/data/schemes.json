@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pm-kisan",
+    "schemeName": "PM Kisan Samman Nidhi",
+    "category": "Agriculture",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 100,
+      "incomeLimit": 300000,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Farmer"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must own cultivable land."
+    },
+    "benefits": "Financial benefit of ₹6000 per year in three equal installments.",
+    "howToApply": "Online through pmkisan.gov.in or Common Service Centres (CSCs).",
+    "requiredDocuments": ["Aadhaar Card", "Bank Account Details", "Land Holding Papers"],
+    "officialWebsiteUrl": "https://pmkisan.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "pm-awas",
+    "schemeName": "Pradhan Mantri Awas Yojana",
+    "category": "Housing",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 70,
+      "incomeLimit": 1800000,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Salaried", "Self-employed", "Farmer", "Unemployed", "Small Business Owner"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must not own a pucca house in India."
+    },
+    "benefits": "Credit-linked subsidy for purchasing or constructing a house.",
+    "howToApply": "Apply online at pmaymis.gov.in or through banks/housing finance companies.",
+    "requiredDocuments": ["Aadhaar", "Income Proof", "Property Documents"],
+    "officialWebsiteUrl": "https://pmaymis.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "mudra-loan",
+    "schemeName": "Pradhan Mantri Mudra Yojana",
+    "category": "Business",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 65,
+      "incomeLimit": 99999999,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Self-employed", "Small Business Owner"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "For non-farm, micro or small enterprises."
+    },
+    "benefits": "Loans up to ₹10 Lakhs without collateral.",
+    "howToApply": "Apply at banks, NBFCs, or the Udyamimitra portal.",
+    "requiredDocuments": ["Identity Proof", "Business Proof", "Project Report"],
+    "officialWebsiteUrl": "https://www.mudra.org.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "startup-india",
+    "schemeName": "Startup India Seed Fund Scheme",
+    "category": "Business",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 100,
+      "incomeLimit": 99999999,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Self-employed", "Small Business Owner"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must be a DPIIT recognized startup."
+    },
+    "benefits": "Seed funding up to ₹50 Lakhs for early-stage startups.",
+    "howToApply": "Apply online at the Startup India portal.",
+    "requiredDocuments": ["DPIIT Recognition Certificate", "Pitch Deck", "Incorporation Certificate"],
+    "officialWebsiteUrl": "https://www.startupindia.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "schemeName": "Sukanya Samriddhi Yojana",
+    "category": "Savings",
+    "eligibilityCriteria": {
+      "ageMin": 0,
+      "ageMax": 50,
+      "incomeLimit": 99999999,
+      "gender": ["Female"],
+      "occupation": ["Salaried", "Self-employed", "Farmer", "Unemployed", "Small Business Owner", "Student"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Account must be opened by the parent/guardian for a girl child under 10 years of age."
+    },
+    "benefits": "High interest savings scheme with tax benefits for girl child's education and marriage.",
+    "howToApply": "Open an account at any Post Office or authorized bank.",
+    "requiredDocuments": ["Birth Certificate of Girl Child", "Identity and Address Proof of Parent"],
+    "officialWebsiteUrl": "https://www.indiapost.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "atal-pension",
+    "schemeName": "Atal Pension Yojana",
+    "category": "Pension",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 40,
+      "incomeLimit": 99999999,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Farmer", "Salaried", "Self-employed", "Unemployed", "Small Business Owner"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must have a bank account linked to Aadhaar."
+    },
+    "benefits": "Guaranteed minimum pension of ₹1000 to ₹5000 per month after age 60.",
+    "howToApply": "Apply through your bank branch.",
+    "requiredDocuments": ["Aadhaar", "Bank Account Details"],
+    "officialWebsiteUrl": "https://npscra.nsdl.co.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "national-scholarship",
+    "schemeName": "National Scholarship Scheme",
+    "category": "Education",
+    "eligibilityCriteria": {
+      "ageMin": 5,
+      "ageMax": 30,
+      "incomeLimit": 250000,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Student"],
+      "states": ["All"],
+      "categoryAllowed": ["OBC", "SC", "ST", "General"],
+      "specialRules": "Must be pursuing education in recognized institutions."
+    },
+    "benefits": "Financial assistance up to ₹50,000 for higher education.",
+    "howToApply": "Apply online via the National Scholarship Portal (NSP).",
+    "requiredDocuments": ["Aadhaar", "Income Certificate", "Caste Certificate", "Mark sheets"],
+    "officialWebsiteUrl": "https://scholarships.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "ujjwala-yojana",
+    "schemeName": "Pradhan Mantri Ujjwala Yojana",
+    "category": "Energy",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 100,
+      "incomeLimit": 250000,
+      "gender": ["Female"],
+      "occupation": ["Farmer", "Self-employed", "Unemployed"],
+      "states": ["All"],
+      "categoryAllowed": ["SC", "ST", "OBC", "General"],
+      "specialRules": "Applicant must be a woman from a BPL household."
+    },
+    "benefits": "Free LPG gas connection.",
+    "howToApply": "Apply at the nearest LPG distributor.",
+    "requiredDocuments": ["BPL Ration Card", "Aadhaar Card", "Bank Account"],
+    "officialWebsiteUrl": "https://www.pmuy.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "ayushman-bharat",
+    "schemeName": "Ayushman Bharat PM-JAY",
+    "category": "Healthcare",
+    "eligibilityCriteria": {
+      "ageMin": 0,
+      "ageMax": 100,
+      "incomeLimit": 500000,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Farmer", "Self-employed", "Unemployed", "Student"],
+      "states": ["All"],
+      "categoryAllowed": ["SC", "ST", "OBC", "General"],
+      "specialRules": "Based on SECC 2011 database criteria."
+    },
+    "benefits": "Health insurance cover up to ₹5,000,000 per family per year.",
+    "howToApply": "Check eligibility online and get an e-card at empaneled hospitals or CSCs.",
+    "requiredDocuments": ["Aadhaar", "Ration Card"],
+    "officialWebsiteUrl": "https://pmjay.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "pm-vishwakarma",
+    "schemeName": "PM Vishwakarma",
+    "category": "Skill Development",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 65,
+      "incomeLimit": 99999999,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Small Business Owner", "Self-employed"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must be an artisan or craftsperson working in specific trades."
+    },
+    "benefits": "Skill training, toolkit incentive of ₹15,000, and collateral-free credit support up to ₹3 Lakhs.",
+    "howToApply": "Register on the PM Vishwakarma portal.",
+    "requiredDocuments": ["Aadhaar", "Bank Account", "Trade Proof"],
+    "officialWebsiteUrl": "https://pmvishwakarma.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "stand-up-india",
+    "schemeName": "Stand Up India",
+    "category": "Business",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 100,
+      "incomeLimit": 99999999,
+      "gender": ["Female", "Male", "Other"],
+      "occupation": ["Small Business Owner", "Self-employed"],
+      "states": ["All"],
+      "categoryAllowed": ["SC", "ST", "General", "OBC"],
+      "specialRules": "Must be an SC/ST or woman entrepreneur setting up a greenfield enterprise."
+    },
+    "benefits": "Bank loans between ₹10 Lakhs and ₹1 Crore.",
+    "howToApply": "Apply directly at bank branches or via the Stand Up India portal.",
+    "requiredDocuments": ["Identity Proof", "Address Proof", "Caste Certificate (if applicable)", "Project Report"],
+    "officialWebsiteUrl": "https://www.standupmitra.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "pm-svanidhi",
+    "schemeName": "PM SVANidhi",
+    "category": "Business",
+    "eligibilityCriteria": {
+      "ageMin": 18,
+      "ageMax": 65,
+      "incomeLimit": 99999999,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Self-employed", "Small Business Owner"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must be a street vendor active on or before March 24, 2020."
+    },
+    "benefits": "Working capital loan up to ₹10,000 initially, with interest subsidy.",
+    "howToApply": "Apply via the PM SVANidhi portal or at nearby banks/CSCs.",
+    "requiredDocuments": ["Aadhaar", "Vending Certificate / ID Card issued by ULBs"],
+    "officialWebsiteUrl": "https://pmsvanidhi.mohua.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "nmms-scholarship",
+    "schemeName": "National Means-cum-Merit Scholarship",
+    "category": "Education",
+    "eligibilityCriteria": {
+      "ageMin": 13,
+      "ageMax": 16,
+      "incomeLimit": 350000,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Student"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "For students studying in class VIII in government/aided schools."
+    },
+    "benefits": "Scholarship of ₹12,000 per annum to study from Class IX to XII.",
+    "howToApply": "Apply via the National Scholarship Portal (NSP).",
+    "requiredDocuments": ["Income Certificate", "Mark Sheet", "Aadhaar"],
+    "officialWebsiteUrl": "https://scholarships.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "post-matric-scholarship",
+    "schemeName": "Post Matric Scholarship",
+    "category": "Education",
+    "eligibilityCriteria": {
+      "ageMin": 15,
+      "ageMax": 30,
+      "incomeLimit": 250000,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Student"],
+      "states": ["All"],
+      "categoryAllowed": ["SC", "ST", "OBC"],
+      "specialRules": "Must be studying at post-matriculation level."
+    },
+    "benefits": "Financial assistance to SC/ST/OBC students for post-matriculation courses.",
+    "howToApply": "Apply via the National Scholarship Portal (NSP) or State Portals.",
+    "requiredDocuments": ["Caste Certificate", "Income Certificate", "Previous Year Mark Sheet"],
+    "officialWebsiteUrl": "https://scholarships.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
+  {
+    "id": "scss",
+    "schemeName": "Senior Citizens Savings Scheme",
+    "category": "Savings",
+    "eligibilityCriteria": {
+      "ageMin": 60,
+      "ageMax": 100,
+      "incomeLimit": 99999999,
+      "gender": ["Male", "Female", "Other"],
+      "occupation": ["Senior Citizen", "Salaried", "Self-employed", "Farmer"],
+      "states": ["All"],
+      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "specialRules": "Must be an individual above 60 years of age."
+    },
+    "benefits": "High interest rate and safe investment option for senior citizens.",
+    "howToApply": "Open an account at any Post Office or authorized bank.",
+    "requiredDocuments": ["Age Proof", "Aadhaar", "PAN"],
+    "officialWebsiteUrl": "https://www.indiapost.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  }
+]
