@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Calendar, User, Briefcase, MapPin, IndianRupee, Tag, Shield, Search, UserCircle } from 'lucide-react';
 import Emblem from './Emblem';
+import WaveBackground from './WaveBackground';
 
 const STATES = [
   "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh",
@@ -46,15 +47,7 @@ const ProfileForm = ({ profile, setProfile, onSubmit }) => {
   };
 
   return (
-    <div
-  className="min-h-screen flex flex-col items-center py-8 px-4 relative"
-  style={{
-    backgroundImage: "url('/assets/form-bg.jpg')",
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-    backgroundRepeat: "no-repeat"
-  }}
->
+    <div className="page-bg india-gate-bg flex flex-col items-center min-h-screen py-8 px-4">
       <div className="relative z-10 w-full max-w-[780px] flex flex-col items-center">
         {/* Emblem */}
         <Emblem size={70} />
@@ -216,6 +209,7 @@ const ProfileForm = ({ profile, setProfile, onSubmit }) => {
         </div>
       </div>
 
+      <WaveBackground />
     </div>
   );
 };

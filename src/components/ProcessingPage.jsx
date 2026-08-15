@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { CheckCircle2, Shield } from 'lucide-react';
 import Emblem from './Emblem';
+import WaveBackground from './WaveBackground';
 
 const STEPS = [
   'Checking Age Eligibility',
@@ -48,15 +49,7 @@ const ProcessingPage = ({ fullName, onComplete }) => {
   const offset = circumference - (circumference * progress) / 100;
 
   return (
-    <div
-  className="min-h-screen flex flex-col items-center justify-center px-4 relative"
-  style={{
-    backgroundImage: "url('/assets/processing-bg.jpg')",
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-    backgroundRepeat: "no-repeat"
-  }}
->
+    <div className="page-bg india-gate-bg flex flex-col items-center justify-center min-h-screen px-4">
       {/* Floating decorative icons */}
       <div className="absolute left-[8%] top-[25%] w-12 h-12 rounded-full bg-white shadow-lg flex items-center justify-center text-blue-500 animate-float z-0">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -154,6 +147,7 @@ const ProcessingPage = ({ fullName, onComplete }) => {
         <span className="text-sm font-medium text-gray-700">Your data is secure and not stored anywhere.</span>
       </div>
 
+      <WaveBackground />
     </div>
   );
 };

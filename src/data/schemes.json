@@ -87,7 +87,7 @@
       "ageMin": 0,
       "ageMax": 50,
       "incomeLimit": 99999999,
-      "gender": ["Female"],
+      "gender": ["Female", "Male", "Other"],
       "occupation": ["Salaried", "Self-employed", "Farmer", "Unemployed", "Small Business Owner", "Student"],
       "states": ["All"],
       "categoryAllowed": ["General", "OBC", "SC", "ST"],

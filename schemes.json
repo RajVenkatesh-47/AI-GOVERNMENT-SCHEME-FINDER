@@ -7,15 +7,32 @@
       "ageMin": 18,
       "ageMax": 100,
       "incomeLimit": 300000,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Farmer"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Farmer"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must own cultivable land."
     },
     "benefits": "Financial benefit of ₹6000 per year in three equal installments.",
     "howToApply": "Online through pmkisan.gov.in or Common Service Centres (CSCs).",
-    "requiredDocuments": ["Aadhaar Card", "Bank Account Details", "Land Holding Papers"],
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Bank Account Details",
+      "Land Holding Papers"
+    ],
     "officialWebsiteUrl": "https://pmkisan.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -27,15 +44,36 @@
       "ageMin": 18,
       "ageMax": 70,
       "incomeLimit": 1800000,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Salaried", "Self-employed", "Farmer", "Unemployed", "Small Business Owner"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Salaried",
+        "Self-employed",
+        "Farmer",
+        "Unemployed",
+        "Small Business Owner"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must not own a pucca house in India."
     },
     "benefits": "Credit-linked subsidy for purchasing or constructing a house.",
     "howToApply": "Apply online at pmaymis.gov.in or through banks/housing finance companies.",
-    "requiredDocuments": ["Aadhaar", "Income Proof", "Property Documents"],
+    "requiredDocuments": [
+      "Aadhaar",
+      "Income Proof",
+      "Property Documents"
+    ],
     "officialWebsiteUrl": "https://pmaymis.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -47,15 +85,33 @@
       "ageMin": 18,
       "ageMax": 65,
       "incomeLimit": 99999999,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Self-employed", "Small Business Owner"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Self-employed",
+        "Small Business Owner"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "For non-farm, micro or small enterprises."
     },
     "benefits": "Loans up to ₹10 Lakhs without collateral.",
     "howToApply": "Apply at banks, NBFCs, or the Udyamimitra portal.",
-    "requiredDocuments": ["Identity Proof", "Business Proof", "Project Report"],
+    "requiredDocuments": [
+      "Identity Proof",
+      "Business Proof",
+      "Project Report"
+    ],
     "officialWebsiteUrl": "https://www.mudra.org.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -67,19 +123,75 @@
       "ageMin": 18,
       "ageMax": 100,
       "incomeLimit": 99999999,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Self-employed", "Small Business Owner"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Self-employed",
+        "Small Business Owner"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must be a DPIIT recognized startup."
     },
     "benefits": "Seed funding up to ₹50 Lakhs for early-stage startups.",
     "howToApply": "Apply online at the Startup India portal.",
-    "requiredDocuments": ["DPIIT Recognition Certificate", "Pitch Deck", "Incorporation Certificate"],
+    "requiredDocuments": [
+      "DPIIT Recognition Certificate",
+      "Pitch Deck",
+      "Incorporation Certificate"
+    ],
     "officialWebsiteUrl": "https://www.startupindia.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
-
+  {
+    "id": "sukanya-samriddhi",
+    "schemeName": "Sukanya Samriddhi Yojana",
+    "category": "Savings",
+    "eligibilityCriteria": {
+      "ageMin": 0,
+      "ageMax": 50,
+      "incomeLimit": 99999999,
+      "gender": [
+        "Female"
+      ],
+      "occupation": [
+        "Salaried",
+        "Self-employed",
+        "Farmer",
+        "Unemployed",
+        "Small Business Owner",
+        "Student"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
+      "specialRules": "Account must be opened by the parent/guardian for a girl child under 10 years of age."
+    },
+    "benefits": "High interest savings scheme with tax benefits for girl child's education and marriage.",
+    "howToApply": "Open an account at any Post Office or authorized bank.",
+    "requiredDocuments": [
+      "Birth Certificate of Girl Child",
+      "Identity and Address Proof of Parent"
+    ],
+    "officialWebsiteUrl": "https://www.indiapost.gov.in",
+    "sourceNote": "Verify from official portal before final submission"
+  },
   {
     "id": "atal-pension",
     "schemeName": "Atal Pension Yojana",
@@ -88,15 +200,35 @@
       "ageMin": 18,
       "ageMax": 40,
       "incomeLimit": 99999999,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Farmer", "Salaried", "Self-employed", "Unemployed", "Small Business Owner"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Farmer",
+        "Salaried",
+        "Self-employed",
+        "Unemployed",
+        "Small Business Owner"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must have a bank account linked to Aadhaar."
     },
     "benefits": "Guaranteed minimum pension of ₹1000 to ₹5000 per month after age 60.",
     "howToApply": "Apply through your bank branch.",
-    "requiredDocuments": ["Aadhaar", "Bank Account Details"],
+    "requiredDocuments": [
+      "Aadhaar",
+      "Bank Account Details"
+    ],
     "officialWebsiteUrl": "https://npscra.nsdl.co.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -108,15 +240,33 @@
       "ageMin": 5,
       "ageMax": 30,
       "incomeLimit": 250000,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Student"],
-      "states": ["All"],
-      "categoryAllowed": ["OBC", "SC", "ST", "General"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "OBC",
+        "SC",
+        "ST",
+        "General"
+      ],
       "specialRules": "Must be pursuing education in recognized institutions."
     },
     "benefits": "Financial assistance up to ₹50,000 for higher education.",
     "howToApply": "Apply online via the National Scholarship Portal (NSP).",
-    "requiredDocuments": ["Aadhaar", "Income Certificate", "Caste Certificate", "Mark sheets"],
+    "requiredDocuments": [
+      "Aadhaar",
+      "Income Certificate",
+      "Caste Certificate",
+      "Mark sheets"
+    ],
     "officialWebsiteUrl": "https://scholarships.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -128,15 +278,32 @@
       "ageMin": 18,
       "ageMax": 100,
       "incomeLimit": 250000,
-      "gender": ["Female"],
-      "occupation": ["Farmer", "Self-employed", "Unemployed"],
-      "states": ["All"],
-      "categoryAllowed": ["SC", "ST", "OBC", "General"],
+      "gender": [
+        "Female"
+      ],
+      "occupation": [
+        "Farmer",
+        "Self-employed",
+        "Unemployed"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "SC",
+        "ST",
+        "OBC",
+        "General"
+      ],
       "specialRules": "Applicant must be a woman from a BPL household."
     },
     "benefits": "Free LPG gas connection.",
     "howToApply": "Apply at the nearest LPG distributor.",
-    "requiredDocuments": ["BPL Ration Card", "Aadhaar Card", "Bank Account"],
+    "requiredDocuments": [
+      "BPL Ration Card",
+      "Aadhaar Card",
+      "Bank Account"
+    ],
     "officialWebsiteUrl": "https://www.pmuy.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -148,15 +315,34 @@
       "ageMin": 0,
       "ageMax": 100,
       "incomeLimit": 500000,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Farmer", "Self-employed", "Unemployed", "Student"],
-      "states": ["All"],
-      "categoryAllowed": ["SC", "ST", "OBC", "General"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Farmer",
+        "Self-employed",
+        "Unemployed",
+        "Student"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "SC",
+        "ST",
+        "OBC",
+        "General"
+      ],
       "specialRules": "Based on SECC 2011 database criteria."
     },
     "benefits": "Health insurance cover up to ₹5,000,000 per family per year.",
     "howToApply": "Check eligibility online and get an e-card at empaneled hospitals or CSCs.",
-    "requiredDocuments": ["Aadhaar", "Ration Card"],
+    "requiredDocuments": [
+      "Aadhaar",
+      "Ration Card"
+    ],
     "officialWebsiteUrl": "https://pmjay.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -168,15 +354,33 @@
       "ageMin": 18,
       "ageMax": 65,
       "incomeLimit": 99999999,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Small Business Owner", "Self-employed"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Small Business Owner",
+        "Self-employed"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must be an artisan or craftsperson working in specific trades."
     },
     "benefits": "Skill training, toolkit incentive of ₹15,000, and collateral-free credit support up to ₹3 Lakhs.",
     "howToApply": "Register on the PM Vishwakarma portal.",
-    "requiredDocuments": ["Aadhaar", "Bank Account", "Trade Proof"],
+    "requiredDocuments": [
+      "Aadhaar",
+      "Bank Account",
+      "Trade Proof"
+    ],
     "officialWebsiteUrl": "https://pmvishwakarma.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -188,15 +392,34 @@
       "ageMin": 18,
       "ageMax": 100,
       "incomeLimit": 99999999,
-      "gender": ["Female", "Male", "Other"],
-      "occupation": ["Small Business Owner", "Self-employed"],
-      "states": ["All"],
-      "categoryAllowed": ["SC", "ST", "General", "OBC"],
+      "gender": [
+        "Female",
+        "Male",
+        "Other"
+      ],
+      "occupation": [
+        "Small Business Owner",
+        "Self-employed"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "SC",
+        "ST",
+        "General",
+        "OBC"
+      ],
       "specialRules": "Must be an SC/ST or woman entrepreneur setting up a greenfield enterprise."
     },
     "benefits": "Bank loans between ₹10 Lakhs and ₹1 Crore.",
     "howToApply": "Apply directly at bank branches or via the Stand Up India portal.",
-    "requiredDocuments": ["Identity Proof", "Address Proof", "Caste Certificate (if applicable)", "Project Report"],
+    "requiredDocuments": [
+      "Identity Proof",
+      "Address Proof",
+      "Caste Certificate (if applicable)",
+      "Project Report"
+    ],
     "officialWebsiteUrl": "https://www.standupmitra.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -208,15 +431,32 @@
       "ageMin": 18,
       "ageMax": 65,
       "incomeLimit": 99999999,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Self-employed", "Small Business Owner"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Self-employed",
+        "Small Business Owner"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must be a street vendor active on or before March 24, 2020."
     },
     "benefits": "Working capital loan up to ₹10,000 initially, with interest subsidy.",
     "howToApply": "Apply via the PM SVANidhi portal or at nearby banks/CSCs.",
-    "requiredDocuments": ["Aadhaar", "Vending Certificate / ID Card issued by ULBs"],
+    "requiredDocuments": [
+      "Aadhaar",
+      "Vending Certificate / ID Card issued by ULBs"
+    ],
     "officialWebsiteUrl": "https://pmsvanidhi.mohua.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -228,15 +468,32 @@
       "ageMin": 13,
       "ageMax": 16,
       "incomeLimit": 350000,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Student"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "For students studying in class VIII in government/aided schools."
     },
     "benefits": "Scholarship of ₹12,000 per annum to study from Class IX to XII.",
     "howToApply": "Apply via the National Scholarship Portal (NSP).",
-    "requiredDocuments": ["Income Certificate", "Mark Sheet", "Aadhaar"],
+    "requiredDocuments": [
+      "Income Certificate",
+      "Mark Sheet",
+      "Aadhaar"
+    ],
     "officialWebsiteUrl": "https://scholarships.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -248,15 +505,31 @@
       "ageMin": 15,
       "ageMax": 30,
       "incomeLimit": 250000,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Student"],
-      "states": ["All"],
-      "categoryAllowed": ["SC", "ST", "OBC"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Student"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "SC",
+        "ST",
+        "OBC"
+      ],
       "specialRules": "Must be studying at post-matriculation level."
     },
     "benefits": "Financial assistance to SC/ST/OBC students for post-matriculation courses.",
     "howToApply": "Apply via the National Scholarship Portal (NSP) or State Portals.",
-    "requiredDocuments": ["Caste Certificate", "Income Certificate", "Previous Year Mark Sheet"],
+    "requiredDocuments": [
+      "Caste Certificate",
+      "Income Certificate",
+      "Previous Year Mark Sheet"
+    ],
     "officialWebsiteUrl": "https://scholarships.gov.in",
     "sourceNote": "Verify from official portal before final submission"
   },
@@ -268,951 +541,36 @@
       "ageMin": 60,
       "ageMax": 100,
       "incomeLimit": 99999999,
-      "gender": ["Male", "Female", "Other"],
-      "occupation": ["Senior Citizen", "Salaried", "Self-employed", "Farmer"],
-      "states": ["All"],
-      "categoryAllowed": ["General", "OBC", "SC", "ST"],
+      "gender": [
+        "Male",
+        "Female",
+        "Other"
+      ],
+      "occupation": [
+        "Senior Citizen",
+        "Salaried",
+        "Self-employed",
+        "Farmer"
+      ],
+      "states": [
+        "All"
+      ],
+      "categoryAllowed": [
+        "General",
+        "OBC",
+        "SC",
+        "ST"
+      ],
       "specialRules": "Must be an individual above 60 years of age."
     },
     "benefits": "High interest rate and safe investment option for senior citizens.",
     "howToApply": "Open an account at any Post Office or authorized bank.",
-    "requiredDocuments": ["Age Proof", "Aadhaar", "PAN"],
+    "requiredDocuments": [
+      "Age Proof",
+      "Aadhaar",
+      "PAN"
+    ],
     "officialWebsiteUrl": "https://www.indiapost.gov.in",
     "sourceNote": "Verify from official portal before final submission"
-  },
-
-  
-
-  {
-    "scheme_name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
-    "category": "Agriculture",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years, no specific upper limit",
-      "income_limit": "Institutional landholders, income tax payers, and high-income professionals are excluded",
-      "gender": "All genders",
-      "occupation": "Small and marginal landholding farmer families who own cultivable land",
-      "state_specific_rules": "Implemented across all states based on electronic state land records verification"
-    },
-    "benefits": "Direct income support of ₹6,000 per year, paid in three equal installments of ₹2,000 every four months into bank accounts via Direct Benefit Transfer (DBT).",
-    "how_to_apply": "1. Visit the official portal and locate 'Farmers Corner'. 2. Click on 'New Farmer Registration'. 3. Enter Aadhaar details, state, and fill out landholding credentials before submitting.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Land Ownership Records (Khasra/Khatauni)",
-      "Aadhaar-seeded Bank Account Passbook",
-      "Active Mobile Number"
-    ],
-    "official_website_url": "https://pmkisan.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Awas Yojana - Urban (PMAY-U)",
-    "category": "Housing",
-    "eligibility_criteria": {
-      "age_range": "18 years and above for the primary applicant",
-      "income_limit": "EWS: Up to ₹3 Lakh; LIG: ₹3-6 Lakh; MIG-I: ₹6-12 Lakh; MIG-II: ₹12-18 Lakh annually",
-      "gender": "All genders (Preference given to female head of household as primary or joint owner)",
-      "occupation": "Urban poor, slum dwellers, and lower to middle-income urban residents",
-      "state_specific_rules": "Valid in all statutory towns notified by state development authorities"
-    },
-    "benefits": "Interest subsidy up to 6.5% on home loans under CLSS, or financial assistance of up to ₹1.5 Lakh under Beneficiary Led Construction (BLC) for building houses.",
-    "how_to_apply": "1. Register on the official portal or through a local Common Service Centre (CSC). 2. Choose the specific application component (e.g., BLC or In-Situ Slum Redevelopment). 3. Fill in residential status, personal information, and income values.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Identity Proof (Voter ID/PAN)",
-      "Income Certificate / Salary Slips",
-      "Affidavit affirming that no pucca house is owned anywhere in India",
-      "Property land title documents (for BLC component)"
-    ],
-    "official_website_url": "https://pmay-urban.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri MUDRA Yojana (PMMY)",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years, maximum up to retirement/loan tenure limit set by the bank",
-      "income_limit": "No fixed income limit; loan sizing matches the verified financial capacity of the unit",
-      "gender": "All genders",
-      "occupation": "Micro/small business owners running non-corporate, non-farm enterprises (trading, retail, services, small manufacturing)",
-      "state_specific_rules": "Disbursed nationwide through public, private, rural banks, and cooperative credit societies"
-    },
-    "benefits": "Collateral-free micro-business loans categorised into three tranches: Shishu (up to ₹50,000), Kishore (above ₹50,000 to ₹5 Lakh), and Tarun (above ₹5 Lakh up to ₹10 Lakh).",
-    "how_to_apply": "1. Approach a partner bank branch or register online via the Udyamimitra portal. 2. Download and fill out the category-specific PMMY application form. 3. Submit the business deployment draft for verification.",
-    "required_documents": [
-      "Aadhaar Card / Voter ID / Passport",
-      "Proof of Business Address and Enterprise Identity",
-      "Udyam Registration Certificate",
-      "Machinery purchase quotations (if applicable)",
-      "Past 6 months bank account statements"
-    ],
-    "official_website_url": "https://www.mudra.org.in"
-  },
-  {
-    "scheme_name": "Startup India Initiative",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years for entity founders",
-      "income_limit": "No personal income limit, but the company's annual turnover must not exceed ₹100 Crore in any financial year",
-      "gender": "All genders (Special financial provisions exist for female-led foundations)",
-      "occupation": "Founders of registered Private Limited companies, Partnership Firms, or LLPs working on innovation and scalable technology",
-      "state_specific_rules": "Entity must not be formed by splitting up or reconstructing an existing business; recognition is valid for 10 years from incorporation"
-    },
-    "benefits": "Income tax exemptions for 3 consecutive years out of 10, capital gains exemptions, 80% rebate on patent filings, 50% rebate on trademarking, fast-track IP examinations, and access to government public procurement relaxes.",
-    "how_to_apply": "1. Incorporate the business structure via MCA. 2. Log into the Startup India portal and build an account. 3. Complete the online recognition application, highlighting innovation features, and submit for DPIIT verification.",
-    "required_documents": [
-      "Certificate of Incorporation or Registration",
-      "Write-up describing the innovative nature, product scalability, and job creation potential",
-      "Patent or trademark details (if filed)",
-      "Entity PAN Card"
-    ],
-    "official_website_url": "https://www.startupindia.gov.in"
-  },
-
-  {
-    "scheme_name": "Atal Pension Yojana (APY)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "18 years to 40 years",
-      "income_limit": "Open to all, except citizens who are income tax payers, who are excluded from onboarding",
-      "gender": "All genders",
-      "occupation": "Workers predominantly within the unorganized sector who do not have any alternate statutory social security covers",
-      "state_specific_rules": "Coordinated uniformly at a national level through the PFRDA database infrastructure"
-    },
-    "benefits": "Guaranteed monthly pension payouts ranging from ₹1,000 to ₹5,000 after attaining 60 years of age, directly scaling with the age at entry and premium accumulation options.",
-    "how_to_apply": "1. Approach the branch holding your current savings bank account. 2. Fill out the physical APY enrollment form. 3. Provide explicit consent for the automatic debiting of monthly/quarterly premiums.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Savings Bank Account Passbook",
-      "Nominee details and identification proof",
-      "Mobile Number"
-    ],
-    "official_website_url": "https://www.npscra.nsdl.co.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri National Overseas Scholarship (NOS)",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "Must be below 35 years as of April 1st of the specified selection cycle year",
-      "income_limit": "Total household income from all streams must be below ₹8 Lakh per annum",
-      "gender": "All genders",
-      "occupation": "Students belonging to Scheduled Castes (SC), Denotified/Nomadic Tribes, or landless agricultural artisan communities",
-      "state_specific_rules": "Applicants must have secured at least 60% marks in their baseline qualifying graduation or post-graduation degree"
-    },
-    "benefits": "Complete financial backing for Master's and Ph.D. programs abroad, covering actual tuition fees, annual maintenance allowance ($15,400 in the USA, £11,100 in the UK), visa fees, medical insurance, and return airfare.",
-    "how_to_apply": "1. Access the online portal during the active registration window. 2. Create a profile and log in. 3. Fill in academic histories, upload the unconditional admission offer letter from a matching international institution, and submit.",
-    "required_documents": [
-      "Caste Certificate issued by an authorized official",
-      "Income Certificate for the financial year",
-      "Unconditional Admission Offer Letter from an overseas university ranked within the top 500 QS rankings",
-      "Mark sheets and Graduation Degree certificates",
-      "Aadhaar Card"
-    ],
-    "official_website_url": "https://nosmsje.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years old",
-      "income_limit": "Belonging to Below Poverty Line (BPL) lists or low-income categories verified by state parameters",
-      "gender": "Female exclusively",
-      "occupation": "Marginalized households (SC/ST, forest dwellers, tea tribes, island communities, or river island populations)",
-      "state_specific_rules": "No existing active LPG connection should be registered in the applicant's household across any public oil company"
-    },
-    "benefits": "A deposit-free LPG connection along with financial aid of ₹1,600 per connection, a free first cylinder refill, a free gas stove, and structural cash subsidies for future refills.",
-    "how_to_apply": "1. Head to the PMUY web portal or contact a local LPG distributor. 2. Fill out the application form with structural family declarations. 3. Submit along with identity parameters to initialize verification.",
-    "required_documents": [
-      "Aadhaar Card of the applicant and all adult household members",
-      "State-issued Ration Card proving family composition",
-      "Bank Account Passbook (Aadhaar-seeded)",
-      "BPL card / Category entitlement certificate"
-    ],
-    "official_website_url": "https://www.pmuy.gov.in"
-  },
-  {
-    "scheme_name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "No age restrictions or family size limits",
-      "income_limit": "Economically vulnerable households mapped via SECC 2011 deprivation traits or active state food security cards",
-      "gender": "All genders",
-      "occupation": "Identified low-tier rural groups or specific unorganized urban workers (e.g., sanitation workers, drivers, cobblers, tailors)",
-      "state_specific_rules": "Co-managed via State Health Agencies; states have flexibility to merge local insurance schemes under this umbrella"
-    },
-    "benefits": "Cashless, paperless health coverage of up to ₹5,00,000 per family annually for secondary and tertiary care hospitalization across all empanelled public and private healthcare facilities.",
-    "how_to_apply": "1. Check matching entitlement on the 'Am I Eligible' link of the PMJAY platform. 2. Visit an empanelled hospital or Ayushman kiosk. 3. Undergo biometric e-KYC via an official Ayushman Mitra to claim the Ayushman Card.",
-    "required_documents": [
-      "Aadhaar Card / Voter ID Card",
-      "Ration Card / PM Letter validating household entry",
-      "Active Mobile Number for biometric validation verification"
-    ],
-    "official_website_url": "https://pmjay.gov.in"
-  },
-  {
-    "scheme_name": "PM Vishwakarma Scheme",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years at registration",
-      "income_limit": "Artisans earning livelihoods via self-employment in the unorganized sector",
-      "gender": "All genders",
-      "occupation": "Artisans and craftspeople specializing in 18 specified traditional trades (e.g., blacksmiths, carpenters, potters, masons, tailors)",
-      "state_specific_rules": "Limited to only one artisan per household. Persons in government service or their immediate families are strictly ineligible."
-    },
-    "benefits": "Recognition through a PM Vishwakarma Certificate and ID Card, basic skill training (5-7 days) and advanced training (15+ days) with a stipend of ₹500/day, a toolkit incentive voucher of ₹15,000, collateral-free loans up to ₹3 Lakh at an interest rate of 5%, and marketing expansion support.",
-    "how_to_apply": "1. Visit a local Common Service Centre (CSC). 2. Complete Aadhaar-linked biometric authentication on the PM Vishwakarma portal. 3. Enter trade-specific parameters and submit for Gram Panchayat/ULB verification stages.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Mobile number registered with Aadhaar",
-      "Bank Account Details (Passbook copy)",
-      "Ration Card copy to map family dependencies"
-    ],
-    "official_website_url": "https://pmvishwakarma.gov.in"
-  },
-  {
-    "scheme_name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "No explicit age bar, must be legally old enough to operate a trade",
-      "income_limit": "No explicit cap; target defined strictly by vendor livelihood status",
-      "gender": "All genders",
-      "occupation": "Street vendors, hawkers, and micro-sellers vending in urban, semi-urban, or rural locations",
-      "state_specific_rules": "Vendors must possess a Certificate of Vending (CoV) or a Letter of Recommendation (LoR) issued by the corresponding Urban Local Body (ULB)"
-    },
-    "benefits": "Collateral-free working capital micro-loans up to ₹10,000 for the first tranche, scaling up to ₹20,000 and ₹50,000 for subsequent timely repayments. Grants a 7% interest subsidy and cashback rewards for processing digital payments.",
-    "how_to_apply": "1. Access the online PM SVANidhi portal or visit a lending institution/CSC. 2. Verify credentials using Aadhaar data and locate the ULB Survey Reference Number (SRN). 3. Apply for the loan tranche online.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Voter ID Card",
-      "Certificate of Vending (CoV) or Letter of Recommendation from the ULB",
-      "Bank account records"
-    ],
-    "official_website_url": "https://pmsvanidhi.mohua.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "18 years to 70 years",
-      "income_limit": "No income restrictions",
-      "gender": "All genders",
-      "occupation": "Open to all individuals possessing an active savings bank or post office account",
-      "state_specific_rules": "Universal scheme executed in collaboration with scheduled commercial banks and general insurance providers"
-    },
-    "benefits": "Accidental death insurance coverage and permanent total disability cover of ₹2 Lakh, and partial permanent disability payout of ₹1 Lakh, against an annual premium of ₹20 auto-debited from the user's account.",
-    "how_to_apply": "1. Log into your active internet banking platform or visit the bank branch. 2. Fill out the PMSBY enrollment card. 3. Submit the document while enabling the auto-debit feature confirmation.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Savings Bank Account Number",
-      "Completed Enrollment Form with Nominee mapping",
-      "Mobile Number"
-    ],
-    "official_website_url": "https://jansuraksha.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "18 years to 50 years (Life risk cover stays functional up to 55 years against regular premium maintenance)",
-      "income_limit": "No income constraints",
-      "gender": "All genders",
-      "occupation": "Open to all individuals holding an active savings bank account",
-      "state_specific_rules": "Administered nationally through automated banking interfaces"
-    },
-    "benefits": "Renewable one-year term life insurance cover of ₹2 Lakh payable to the designated nominee upon the death of the insured individual due to any cause, for an annual premium of ₹436.",
-    "how_to_apply": "1. Approach your primary banking branch or configure inside your net-banking dashboard. 2. Submit the PMJJBY enrollment form with essential health declarations. 3. Consent to the yearly auto-debit instruction.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Savings Bank Passbook Details",
-      "Nominee Identity details",
-      "Self-declaration of good health status"
-    ],
-    "official_website_url": "https://jansuraksha.gov.in"
-  },
-  {
-    "scheme_name": "Stand-Up India Scheme",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years for the primary promoter",
-      "income_limit": "No personal income limit; commercial project viability evaluated by the bank",
-      "gender": "Female entrepreneurs of any category, or SC/ST entrepreneurs of any gender",
-      "occupation": "Entrepreneurs setting up their first greenfield venture in manufacturing, services, trading, or agri-allied sectors",
-      "state_specific_rules": "For non-individual enterprises, a minimum of 51% of shareholding and controlling interest must be held by an SC/ST or woman entrepreneur"
-    },
-    "benefits": "Composite bank credit between ₹10 Lakh and ₹1 Crore covering up to 85% of the total project value, backed by a dedicated credit guarantee framework.",
-    "how_to_apply": "1. Log on to the Stand-Up India portal or visit an commercial bank. 2. Register a profile and pass the interactive eligibility screening. 3. Fill out the common loan application form and link with a choice lender.",
-    "required_documents": [
-      "Aadhaar Card / PAN Card",
-      "Caste Certificate (for SC/ST category individuals)",
-      "Detailed Project Report (DPR) detailing financials",
-      "Proof of business address and incorporation licenses",
-      "Balance sheets of the entity (if existing)"
-    ],
-    "official_website_url": "https://www.standupmitra.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
-    "category": "Housing",
-    "eligibility_criteria": {
-      "age_range": "18 years and above for the primary head",
-      "income_limit": "Rural families living in zero, one, or two-room kachha/dilapidated structures identified through SECC 2011 lists and Awas+ surveys",
-      "gender": "All genders",
-      "occupation": "Rural landless laborers, marginalized workers, and vulnerable rural populations",
-      "state_specific_rules": "Valid in all rural zones across India (except Delhi and Chandigarh); prioritization list is reviewed by the local Gram Sabha"
-    },
-    "benefits": "Financial assistance of ₹1.2 Lakh in plain geographies and ₹1.3 Lakh in hilly, difficult, or IAP districts for constructing a permanent pucca house. Also provides access to 90-95 days of unskilled labor wages under MGNREGS.",
-    "how_to_apply": "1. Selection is derived directly from centralized deprivation lists. 2. To check or add verification details, visit the Gram Panchayat or block official. 3. Data syncing and physical site geo-tagging are carried out by officials via the AwaasSoft app.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Aadhaar-linked Bank Account Passbook",
-      "MGNREGS Job Card Number",
-      "Swachh Bharat Mission (SBM) registration number",
-      "Consent form for data sharing"
-    ],
-    "official_website_url": "https://pmayg.nic.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
-    "category": "Agriculture",
-    "eligibility_criteria": {
-      "age_range": "No age limit, must be a landholder or tenant cultivator",
-      "income_limit": "No explicit income limit, linked to agricultural output scales",
-      "gender": "All genders",
-      "occupation": "All farmers, including sharecroppers and tenant farmers, growing notified crops in notified areas",
-      "state_specific_rules": "Voluntary for all farmers; state governments notify specific crops, regions, and yield scales"
-    },
-    "benefits": "Comprehensive crop insurance against yield losses from non-preventable risks (drought, flood, pests, storms). Farmers pay a uniform low premium: 2% for Kharif, 1.5% for Rabi, and 5% for commercial/horticultural crops.",
-    "how_to_apply": "1. Apply via the online PMFBY portal or through a local bank/CSC/insurance agent. 2. Enter personal details and select state, district, crop, and land survey parameters. 3. Pay the micro-premium online to activate the policy.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Land Possession Proof (Land patch papers/Patta/Rent agreement)",
-      "Crop Sowing Certificate issued by local revenue officials",
-      "Canceled Cheque or Bank Passbook copy"
-    ],
-    "official_website_url": "https://pmfby.gov.in"
-  },
-  {
-    "scheme_name": "Soil Health Card (SHC) Scheme",
-    "category": "Agriculture",
-    "eligibility_criteria": {
-      "age_range": "No age bar",
-      "income_limit": "No income barrier",
-      "gender": "All genders",
-      "occupation": "All land-owning farmers across rural agricultural territories",
-      "state_specific_rules": "Administered by state agriculture departments through widespread village-level soil grid samplings"
-    },
-    "benefits": "Provides a printed Soil Health Card every 3 years for individual farms, outlining the nutrient status (macro, micro, and physical traits) of the soil alongside customized fertilizer and dosage guidance to optimize yields.",
-    "how_to_apply": "1. Samples are collected from fields by state agriculture department staff or via the SHC portal requests. 2. Samples are tested in designated regional soil testing laboratories. 3. The generated health card can be viewed and downloaded using the farmer's details on the portal.",
-    "required_documents": [
-      "Aadhaar Card or land ID tracking data",
-      "Land Ownership details (Khata/Khasra number)",
-      "Mobile Number"
-    ],
-    "official_website_url": "https://soilhealth.dac.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
-    "category": "Agriculture",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years",
-      "income_limit": "No income restrictions",
-      "gender": "All genders",
-      "occupation": "Farmers, members of water user associations, cooperative societies, and self-help groups holding cultivable fields",
-      "state_specific_rules": "Subsidies under 'Per Drop More Crop' are governed and top-funded dynamically by state-level sanctioning bodies"
-    },
-    "benefits": "Substantial financial assistance/subsidies (up to 45-55% based on farm category) for installing micro-irrigation systems like drip and sprinkler mechanisms, along with localized water source developments.",
-    "how_to_apply": "1. Register on the state-specific PMKSY/micro-irrigation extension node or the central portal. 2. Complete an application specifying field layouts and system requirements. 3. State field officers verify physical land layout before sanctioning installation subsidies.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Land ownership certificate / RoR (Record of Rights)",
-      "Bank Account details",
-      "Electricity connection clearance (if applicable for water pumps)"
-    ],
-    "official_website_url": "https://pmksy.gov.in"
-  },
-  {
-    "scheme_name": "PM Matsya Sampada Yojana (PMMSY)",
-    "category": "Agriculture",
-    "eligibility_criteria": {
-      "age_range": "18 years to 65 years",
-      "income_limit": "No income cap, targets economic upliftment of aquatic workers",
-      "gender": "All genders (Specific higher subsidy rates for women entrepreneurs and SC/ST groups)",
-      "occupation": "Fishers, fish farmers, fish workers, fish vendors, SC/ST/Women fishers, and fisheries cooperatives",
-      "state_specific_rules": "Project proposals are reviewed and forwarded by State Fisheries Directorates based on regional resource availability"
-    },
-    "benefits": "Financial assistance covering 40% (for general category) to 60% (for SC/ST/Women) of project costs for setup items like new ponds, aquaculture units, biofloc systems, deep-sea vessels, and cold-chain transport networks.",
-    "how_to_apply": "1. Prepare a Detailed Project Report (DPR) matching the approved PMMSY guidelines. 2. Submit the proposal to the district fisheries office or online via the portal. 3. Project clearance passes through District and State Level Committees for financial approval.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Land/Water body lease agreements or ownership titles",
-      "Fisheries Registration/License certificate",
-      "Detailed Project Report (DPR)",
-      "Bank Passbook credentials"
-    ],
-    "official_website_url": "https://pmmsy.dahed.in"
-  },
-  {
-    "scheme_name": "Kisan Credit Card (KCC) Scheme",
-    "category": "Agriculture",
-    "eligibility_criteria": {
-      "age_range": "18 years to 75 years (Co-borrower mandatory if age exceeds 60 years)",
-      "income_limit": "Based on crop cultivation scales and operational farm parameters",
-      "gender": "All genders",
-      "occupation": "Owner-cultivators, tenant farmers, sharecroppers, self-help groups, and farmers in animal husbandry/fisheries",
-      "state_specific_rules": "Available across all cooperative, commercial, and regional rural banks nationwide"
-    },
-    "benefits": "Provides flexible, revolving credit facilities for short-term cultivation needs, post-harvest costs, and consumption requirements at a low 7% interest rate, dropping to 4% upon timely repayment thanks to a 3% prompt repayment incentive.",
-    "how_to_apply": "1. Visit a local commercial bank branch or download the KCC application form from institutional portals. 2. Fill out land tracking blocks and crop sowing arrays. 3. Submit to the credit officer for field validation and card activation.",
-    "required_documents": [
-      "Aadhaar Card / Voter ID Card",
-      "Land Revenue Records showing cultivation validation",
-      "Crop Sowing Certificate from village accountant",
-      "Passport size photographs"
-    ],
-    "official_website_url": "https://www.myscheme.gov.in"
-  },
-  {
-    "scheme_name": "National Apprenticeship Promotion Scheme (NAPS)",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "Minimum 14 years (18 years for hazardous occupations), no upper age bar",
-      "income_limit": "No income ceiling",
-      "gender": "All genders",
-      "occupation": "Students, ITI graduates, diploma holders, graduates, and school dropouts seeking professional skills",
-      "state_specific_rules": "Managed centrally by NSDC across participating industrial establishments throughout India"
-    },
-    "benefits": "Sharing of 25% of prescribed stipend subject to a maximum of ₹1,500 per month per apprentice by the Government of India directly to the candidate's account, plus financial support for basic training costs.",
-    "how_to_apply": "1. Register as a candidate on the central Apprenticeship Training Portal. 2. Complete identity validation and upload educational assets. 3. Search for active industry vacancies and apply online.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Educational Qualification Certificates / ITI Mark sheets",
-      "Bank Account details (Aadhaar linked)",
-      "Passport-sized photograph"
-    ],
-    "official_website_url": "https://www.apprenticeshipindia.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) - Central Sector Scholarship",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "18 years to 25 years generally",
-      "income_limit": "Gross parental/family income must not exceed ₹4.5 Lakh per annum",
-      "gender": "All genders",
-      "occupation": "Regular students pursuing higher education in recognized colleges and universities",
-      "state_specific_rules": "Ranked above the 80th percentile of successful candidates in the respective state board's Class 12 exams"
-    },
-    "benefits": "Financial assistance of ₹12,000 per annum for the first three years of undergraduate study, and ₹20,000 per annum for postgraduate studies, credited directly via DBT.",
-    "how_to_apply": "1. Visit the National Scholarship Portal (NSP). 2. Register as a fresh applicant and select Central Schemes -> Ministry of Education. 3. Complete form submission and track institutional verification.",
-    "required_documents": [
-      "Class 12 Mark sheet / Passing Certificate",
-      "Income Certificate issued by a competent state authority",
-      "Caste Certificate (where applicable)",
-      "Fee receipt of current college admission",
-      "Aadhaar Card"
-    ],
-    "official_website_url": "https://scholarships.gov.in"
-  },
-  {
-    "scheme_name": "PM-YASASVI Top Class School Education Scholarship",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "Students studying in Class 9 or Class 11 in identified top schools",
-      "income_limit": "Annual income of parents/guardians must not exceed ₹2.5 Lakh per annum",
-      "gender": "All genders",
-      "occupation": "Students belonging to Other Backward Classes (OBC), Economically Backward Classes (EBC), and Nomadic/Semi-Nomadic Tribes (DNT)",
-      "state_specific_rules": "Must be studying within designated top-tier schools notified by the Ministry of Social Justice and Empowerment"
-    },
-    "benefits": "Full scholarship covering school tuition fees, hostel fees, and other administrative expenses up to a maximum ceiling of ₹75,000 per annum for Class 9/10 and ₹1,25,000 per annum for Class 11/12.",
-    "how_to_apply": "1. Access the National Scholarship Portal (NSP) or the NTA exam site during the active window. 2. Register under the PM-YASASVI category. 3. Provide academic proofs, institution details, and upload income validations.",
-    "required_documents": [
-      "Aadhaar Card",
-      "OBC/EBC/DNT Category Certificate",
-      "Income Certificate from a competent authority",
-      "Previous Class mark sheet",
-      "Bonafide Student Certificate from the current school"
-    ],
-    "official_website_url": "https://scholarships.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Vidyalaxmi Scheme",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "Matching the age guidelines of the chosen higher education course",
-      "income_limit": "No explicit cap; terms match banking educational lending structures",
-      "gender": "All genders",
-      "occupation": "Students who have secured admission to higher education courses in India or abroad through entrance tests or merit routes",
-      "state_specific_rules": "Unified platform operating across all public and top private banks in the country"
-    },
-    "benefits": "A single-window gateway for students to view, apply, and track education loan applications across multiple banks, with access to interest subsidy schemes managed by the central government.",
-    "how_to_apply": "1. Register on the Vidya Lakshmi portal. 2. Fill out the Common Educational Loan Application Form (CELAF). 3. Browse bank options, choose up to three banks/schemes, and submit online.",
-    "required_documents": [
-      "Letter of admission from the educational institution",
-      "Fee structure break-up document",
-      "Academic mark sheets (10th, 12th, Graduation)",
-      "Income proof / IT returns of parents/co-borrower",
-      "Aadhaar Card and PAN Card"
-    ],
-    "official_website_url": "https://www.vidyalakshmi.co.in"
-  },
-  {
-    "scheme_name": "Post-Matric Scholarship for Scheduled Caste Students",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "No explicit age bar, subject to course admission rules",
-      "income_limit": "Combined parental/family income must not exceed ₹2.5 Lakh per annum",
-      "gender": "All genders",
-      "occupation": "Students belonging to the Scheduled Caste (SC) category pursuing post-matriculation courses",
-      "state_specific_rules": "Domicile must belong to the applying state; student must be enrolled in a government-recognized institution"
-    },
-    "benefits": "Comprehensive coverage including 100% compulsory non-refundable fees (including tuition fees) charged by the institution, alongside a monthly academic allowance up to ₹1,200 depending on the course group.",
-    "how_to_apply": "1. Register on the state scholarship portal or the central National Scholarship Portal (NSP). 2. Select the Post-Matric Scholarship for SC students. 3. Input bank details, college registration ID, and upload standard certificates.",
-    "required_documents": [
-      "Caste Certificate (SC) issued by a competent authority",
-      "Income Certificate of parents",
-      "Mark sheet of the last qualifying examination",
-      "Fee receipt of the current academic year",
-      "Aadhaar Card (linked to bank account)"
-    ],
-    "official_website_url": "https://scholarships.gov.in"
-  },
-  {
-    "scheme_name": "Central Sector Interest Subsidy (CSIS) Scheme",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "Applicable for the duration of the approved technical/professional course",
-      "income_limit": "Gross parental/family income must not exceed ₹4.5 Lakh per annum",
-      "gender": "All genders",
-      "occupation": "Students pursuing approved professional or technical undergraduate/postgraduate degrees in India",
-      "state_specific_rules": "Must have availed an educational loan under the IBA Model Loan Scheme from a scheduled commercial bank"
-    },
-    "benefits": "Full interest waiver/subsidy during the moratorium period (course duration plus one year) on educational loans up to ₹7.5 Lakh, with the central government directly compensating the lending bank.",
-    "how_to_apply": "1. Apply for the subsidy through the lending bank where the education loan was sanctioned. 2. The bank verifies income parameters and updates data on the Canara Bank portal (nodal agency). 3. Interest adjustments are credited directly to the loan account.",
-    "required_documents": [
-      "Income Certificate issued by a state-designated authority",
-      "Education Loan Sanction Letter",
-      "Bonafide Certificate from the college/university",
-      "Aadhaar Card"
-    ],
-    "official_website_url": "https://www.education.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "10 years and above",
-      "income_limit": "No income limit, focused on unbanked households",
-      "gender": "All genders",
-      "occupation": "Open to all unbanked individuals, with a strong focus on economically weaker sections",
-      "state_specific_rules": "Valid uniformly across all bank branches and business correspondent points throughout India"
-    },
-    "benefits": "A basic savings bank deposit account with zero minimum balance requirements, an inbuilt RuPay debit card, a built-in accident insurance cover of ₹2 Lakh, and an overdraft facility up to ₹10,000 for eligible account holders.",
-    "how_to_apply": "1. Visit any bank branch or a Bank Mitra/Business Correspondent kiosk. 2. Fill out the PMJDY account opening form. 3. Submit identity and address proofs for instant e-KYC account generation.",
-    "required_documents": [
-      "Aadhaar Card or Voter ID or PAN Card",
-      "Passport size photograph",
-      "Job card issued by MGNREGA (if alternate ID is unavailable)"
-    ],
-    "official_website_url": "https://pmjdy.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Vaya Vandana Yojana (PMVVY)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "60 years and above (completed) at entry",
-      "income_limit": "No income ceiling, open to all senior citizens",
-      "gender": "All genders",
-      "occupation": "Retired individuals / Senior citizens",
-      "state_specific_rules": "Administered exclusively through the Life Insurance Corporation of India (LIC) infrastructure"
-    },
-    "benefits": "A guaranteed return scheme providing an assured payout rate of interest per annum for a 10-year policy period, functioning as a regular senior citizen monthly/quarterly/yearly pension stream based on initial purchase prices.",
-    "how_to_apply": "1. Visit an LIC branch or purchase online via the official LIC India website. 2. Choose the investment lump-sum scale (up to a maximum of ₹15 Lakh). 3. Complete the PMVVY application form and execute payment.",
-    "required_documents": [
-      "Aadhaar Card",
-      "PAN Card",
-      "Age proof certificate (School certificate/Passport/Voter ID)",
-      "Bank Account details for pension integration"
-    ],
-    "official_website_url": "https://www.licindia.in"
-  },
-  {
-    "scheme_name": "Mahila Samman Savings Certificate (MSSC)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "No age limit, an account can be opened by a woman for herself, or by a guardian on behalf of a minor girl",
-      "income_limit": "No income restrictions",
-      "gender": "Female exclusively",
-      "occupation": "Open to all women across all professions",
-      "state_specific_rules": "Available at all Indian Post Offices and authorized nationalized/private banks"
-    },
-    "benefits": "A fixed deposit scheme offering a high guaranteed interest rate of 7.5% per annum compounded quarterly. The maximum investment limit is ₹2 Lakh for a flexible tenure of 2 years, with partial withdrawal facilities.",
-    "how_to_apply": "1. Visit the nearest post office or designated bank branch. 2. Fill out Form-1 (Account Opening Form for MSSC). 3. Submit the deposit amount via cash or cheque alongside identity verification files.",
-    "required_documents": [
-      "Aadhaar Card",
-      "PAN Card",
-      "Identity verification papers",
-      "Passport size photographs",
-      "Minor's birth certificate (if opening on behalf of a minor girl)"
-    ],
-    "official_website_url": "https://www.indiapost.gov.in"
-  },
-  {
-    "scheme_name": "Sovereign Gold Bond (SGB) Scheme",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years for primary individual applicants",
-      "income_limit": "No income constraints; maximum individual buying limit is 4 kg of gold per financial year",
-      "gender": "All genders",
-      "occupation": "Resident Indian individuals, Hindu Undivided Families (HUFs), trusts, and universities",
-      "state_specific_rules": "Issued by the Reserve Bank of India (RBI) on behalf of the Central Government; available through banks and stock exchanges"
-    },
-    "benefits": "Government securities denominated in grams of gold, eliminating storage risks. Offers a fixed interest rate of 2.50% per annum on the initial investment value, plus complete capital gains tax exemption upon maturity (8 years).",
-    "how_to_apply": "1. Apply online via commercial net-banking applications or physically at post offices/banks during subscription windows. 2. Fill in digital application parameters and link a demat account. 3. Complete payment to receive the holding certificate.",
-    "required_documents": [
-      "PAN Card (Mandatory)",
-      "Aadhaar Card",
-      "Bank Account details / Demat account number",
-      "Voter ID / Passport copy"
-    ],
-    "official_website_url": "https://www.rbi.org.in"
-  },
-  {
-    "scheme_name": "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "18 years and above for enterprise promoters",
-      "income_limit": "Based on business cash flow assessment, matching institutional borrowing ceilings up to ₹5 Crore",
-      "gender": "All genders",
-      "occupation": "New and existing Micro and Small Enterprises (MSEs) involved in manufacturing or service activities",
-      "state_specific_rules": "Excludes retail trade, educational institutions, agriculture, and self-help groups from specific collateral guarantee brackets"
-    },
-    "benefits": "Enables micro and small enterprises to secure collateral-free and/or third-party guarantee-free credit facilities (loans) up to ₹5 Crore from registered commercial banks and financial institutions.",
-    "how_to_apply": "1. Finalize a solid business blueprint/project report. 2. Approach an empanelled lender bank to apply for a business loan. 3. The lending bank evaluates the project and applies for guarantee coverage under the CGTMSE trust.",
-    "required_documents": [
-      "Detailed Project Report (DPR)",
-      "Business Registration / Udyam Certificate",
-      "PAN Card of the enterprise and promoters",
-      "Tax returns and balance sheet projections",
-      "Pollution clearance or operating licenses (where required)"
-    ],
-    "official_website_url": "https://www.cgtmse.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Employment Generation Programme (PMEGP)",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years old, no upper age ceiling",
-      "income_limit": "No family income limit, project cost capped at ₹50 Lakh for manufacturing and ₹20 Lakh for services",
-      "gender": "All genders (Higher subsidy rates provided to women, SC/ST, OBC, and minority categories)",
-      "occupation": "Individual entrepreneurs, self-help groups, and cooperative societies setting up fresh micro-enterprises",
-      "state_specific_rules": "Must have passed at least Class 8 for projects costing above ₹10 Lakh in manufacturing and above ₹5 Lakh in services"
-    },
-    "benefits": "A credit-linked subsidy program providing a margin money subsidy ranging from 15% to 35% of the total project cost, with the remaining balance funded as a bank term loan.",
-    "how_to_apply": "1. Apply via the online PMEGP e-portal managed by KVIC. 2. Fill out the digitized application form, choose the implementing agency (KVIC/KVIB/DIC), and upload project data. 3. The application is reviewed and forwarded to financial banks for processing.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Detailed Project Report (DPR)",
-      "Special Category / Caste Certificate (if claiming higher subsidy)",
-      "Education Qualification Certificate (Class 8 pass certificate)",
-      "Rural Area Certificate issued by local authorities (if applicable)"
-    ],
-    "official_website_url": "https://www.kviconline.gov.in"
-  },
-  {
-    "scheme_name": "PM Formalisation of Micro Food Processing Enterprises (PMFME)",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years, no upper limit",
-      "income_limit": "No specific personal income cap, matches micro-enterprise scale definitions",
-      "gender": "All genders",
-      "occupation": "Individual micro-food processing operators, Self Help Groups (SHGs), Cooperatives, and Farmer Producer Organizations (FPOs)",
-      "state_specific_rules": "Follows a 'One District One Product' (ODOP) conceptual layout, though alternative food domains are also supported"
-    },
-    "benefits": "Provides a credit-linked capital subsidy of 35% of the eligible project cost, up to a maximum of ₹10 Lakh per unit, along with seed capital up to ₹40,000 per member for SHGs for working capital needs.",
-    "how_to_apply": "1. Register on the official PMFME portal. 2. Fill out the application form with details of the food processing unit. 3. A local District Resource Person (DRP) assists in verifying details and preparing the bank loan application.",
-    "required_documents": [
-      "Aadhaar Card and PAN Card of the applicant",
-      "Business registration papers or local body enterprise certificates",
-      "Detailed Project Report (DPR) for the food processing unit",
-      "Bank Account details",
-      "Proof of land/property ownership or rental lease"
-    ],
-    "official_website_url": "https://pmfme.mofpi.gov.in"
-  },
-  {
-    "scheme_name": "Production Linked Incentive (PLI) Scheme",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Not applicable (Corporate entity based)",
-      "income_limit": "Based on minimum baseline investment scales and incremental sales targets varying by industry sector",
-      "gender": "All genders",
-      "occupation": "Manufacturing companies registered in India operating across 14 target sectors (e.g., electronics, pharmaceuticals, automobiles, textiles)",
-      "state_specific_rules": "Entities must hit specific annual incremental manufacturing parameters to unlock structural rewards"
-    },
-    "benefits": "Financial incentives ranging from 4% to 6% on incremental sales of goods manufactured in India over the base year, designed to boost large-scale domestic production and exports.",
-    "how_to_apply": "1. Apply online via the specific project management agency (PMA) portal assigned to each industrial ministry. 2. Submit initial application forms detailing investment targets and technological capabilities. 3. Approved applications are monitored annually for target compliance before incentives are released.",
-    "required_documents": [
-      "Company Registration Certificate / CIN",
-      "Detailed Investment Plan and Audited Financial Statements",
-      "Production and Sales Capacity verifications",
-      "GST Registration Certificate",
-      "PAN Card of the corporate entity"
-    ],
-    "official_website_url": "https://www.india.gov.in"
-  },
-  {
-    "scheme_name": "Make in India Program",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Not applicable (Corporate entity based)",
-      "income_limit": "No income limit, structured to attract major investment capital",
-      "gender": "All genders",
-      "occupation": "Domestic and international corporate groups investing in industrial infrastructure and manufacturing inside India",
-      "state_specific_rules": "Covers 27 focus sectors managed through simplified single-window clearance frameworks across states"
-    },
-    "benefits": "Facilitates foreign direct investment (FDI), fosters innovation, protects intellectual property, and offers relaxed regulatory compliance, fast-track clearances, and tailored state-level industrial land allocation benefits.",
-    "how_to_apply": "1. Access the Make in India and DPIIT investor assistance desks. 2. Submit investment proposals or utilize the National Single Window System (NSWS) portal. 3. Secure necessary approvals and set up industrial facilities.",
-    "required_documents": [
-      "Corporate Incorporation Documents",
-      "Foreign Direct Investment (FDI) clearance documents (where required)",
-      "Industrial License clearances",
-      "Land acquisition / Lease agreements",
-      "Environmental and Factory license permits"
-    ],
-    "official_website_url": "https://www.makeinindia.com"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Jan Aushadhi Pariyojana (PMBJP)",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "Open to all age groups for buying; minimum 18 years for opening a retail store",
-      "income_limit": "No income criteria for buyers; targeted at reducing out-of-pocket health expenditure",
-      "gender": "All genders",
-      "occupation": "Store opening is open to pharmacists, doctors, registered medical practitioners, trust networks, and NGOs",
-      "state_specific_rules": "Store openings must maintain a minimum distance from existing Jan Aushadhi stores as per state guidelines"
-    },
-    "benefits": "Provides access to quality generic medicines, surgical items, and consumables at prices 50% to 90% lower than branded market alternatives through dedicated PMBJP stores.",
-    "how_to_apply": "1. To open a store, apply online via the PMBJP portal. 2. Fill out the application form, choose the location, and pay the processing fee. 3. Enter details of your registered pharmacist and secure the operating license.",
-    "required_documents": [
-      "Aadhaar Card and PAN Card of the applicant",
-      "D.Pharm / B.Pharm Degree certificate and State Pharmacy Council registration",
-      "Store space ownership or lease agreement (minimum 120 sq. ft.)",
-      "Caste/Category certificate (if applying under special incentive categories)"
-    ],
-    "official_website_url": "https://janaushadhi.gov.in"
-  },
-  {
-    "scheme_name": "Ayushman Bhava Campaign / AB-Health and Wellness Centres",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "Open to all age groups from infants to senior citizens",
-      "income_limit": "No income boundaries; focuses on universal community healthcare coverage",
-      "gender": "All genders",
-      "occupation": "Open to all citizens, particularly rural and semi-urban populations",
-      "state_specific_rules": "Implemented at grassroots levels via primary health centers and local wellness hubs in all states"
-    },
-    "benefits": "Free primary healthcare services, maternal and child healthcare consulting, free essential medicines, diagnostic tests, screening for non-communicable diseases (diabetes, hypertension, cancers), and wellness activities like yoga.",
-    "how_to_apply": "1. Walk into any local Ayushman Bharat Health and Wellness Centre (AB-HWC) or Ayushman Arogya Mandir. 2. Create an ABHA (Ayushman Bharat Health Account) ID online or at the counter. 3. Receive ongoing medical services and tracking records.",
-    "required_documents": [
-      "Aadhaar Card or Voter ID",
-      "Mobile number for ABHA ID creation"
-    ],
-    "official_website_url": "https://ab-hwc.nhp.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri TB Mukt Bharat Abhiyaan",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "No age restrictions",
-      "income_limit": "No income restrictions, focuses on eradication of Tuberculosis",
-      "gender": "All genders",
-      "occupation": "Open to any individual diagnosed with Tuberculosis and registered on the Nikshay portal",
-      "state_specific_rules": "Executed through the national health infrastructure across all districts and sub-centers"
-    },
-    "benefits": "Free TB diagnosis, free DOTS treatment regimen, nutritional support of ₹500 per month via Nikshay Poshan Yojana throughout the treatment duration, and access to additional community food baskets provided by Nikshay Mitras.",
-    "how_to_apply": "1. Visit any government health sub-center, primary health center, or designated testing center for screening. 2. Upon testing positive, the patient is registered directly on the central Nikshay digital tracking network by medical staff to activate benefits.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Bank Account details (Passbook) for direct monthly nutritional transfers",
-      "Mobile Number"
-    ],
-    "official_website_url": "https://tbcindia.gov.in"
-  },
-  {
-    "scheme_name": "National Health Mission (NHM) - Free Diagnostics Service",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "No age limits",
-      "income_limit": "Open to all, with priority for economically backward and rural families",
-      "gender": "All genders",
-      "occupation": "Open to all citizens accessing public healthcare delivery facilities",
-      "state_specific_rules": "States can expand the list of free essential laboratory tests and imaging based on regional disease trends"
-    },
-    "benefits": "Provides essential pathology tests, X-rays, ECGs, ultrasounds, and CT scans completely free of cost within public district hospitals, community health centers, and primary clinics.",
-    "how_to_apply": "1. Visit a government healthcare facility or district hospital. 2. Consult the attending medical officer, who will prescribe the necessary diagnostic tests. 3. Present the prescription at the hospital's free internal diagnostic lab counter.",
-    "required_documents": [
-      "Hospital OPD registration slip",
-      "Aadhaar Card / State health card (for identity verification)"
-    ],
-    "official_website_url": "https://nhm.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "Pregnant and lactating mothers aged 19 years and above",
-      "income_limit": "Targeted at economically weaker backgrounds (socially disadvantaged lists or families earning below standard thresholds)",
-      "gender": "Female exclusively",
-      "occupation": "Pregnant women, excluding those in regular employment with the Central/State Government or Public Sector Undertakings",
-      "state_specific_rules": "Valid for the first living child, and financial incentives are expanded for a second child if it is a girl child"
-    },
-    "benefits": "Direct cash incentive of ₹5,000 paid in two tranches upon meeting health milestones (early pregnancy registration, antenatal check-up, and childbirth registration with immunization). An additional ₹6,000 is provided for a second girl child.",
-    "how_to_apply": "1. Apply online via the PMMVY soft portal or through local Anganwadi Centres / Accredited Social Health Activist (ASHA) workers. 2. Submit the registration forms along with required health milestone logs.",
-    "required_documents": [
-      "Aadhaar Card of the woman and her spouse",
-      "Mother and Child Protection (MCP) Card indicating check-up milestones",
-      "Child's Birth Registration Certificate (for later tranches)",
-      "Bank Account Passbook copy linked to Aadhaar"
-    ],
-    "official_website_url": "https://pmmvy.wcd.gov.in"
-  },
-  {
-    "scheme_name": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "18 years to 60 years for Self Help Group (SHG) members",
-      "income_limit": "Families identified via Participatory Identification of Poor (PIP) mechanisms or low-income listings",
-      "gender": "Female primarily (focused on mobilizing women into affinity groups)",
-      "occupation": "Rural poor households, smallholder farmers, and rural landless artisans",
-      "state_specific_rules": "Implemented via State Rural Livelihoods Missions (SRLM) with localized customization of self-help federations"
-    },
-    "benefits": "Enables micro-savings setups and provides interest subvention on bank loans up to ₹3 Lakh (reducing net interest rate to 7% or lower), community investment funds, and extensive livelihood skill training.",
-    "how_to_apply": "1. Form a neighborhood Self Help Group (SHG) consisting of 10-20 women members. 2. Contact the village level organization or local block resource coordinator. 3. Register the group details on the NRLM state portal to unlock bank linkage lines.",
-    "required_documents": [
-      "Aadhaar Cards of all SHG members",
-      "Group bank account opening resolution",
-      "Inter-se Agreement copy signed by members",
-      "SHG baseline resolution and ledger books"
-    ],
-    "official_website_url": "https://aajeevika.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "18 years to 40 years",
-      "income_limit": "Monthly income must be ₹15,000 or less",
-      "gender": "All genders",
-      "occupation": "Unorganized workers (e.g., domestic workers, street vendors, cobblers, brick kiln workers, rickshaw pullers)",
-      "state_specific_rules": "Must not be covered under statutory social security bodies like EPFO, ESIC, or be an income tax payer"
-    },
-    "benefits": "A voluntary and contributory pension scheme providing a guaranteed minimum monthly pension of ₹3,000 after reaching the age of 60 years. The central government matches the subscriber's monthly premium contribution 1:1.",
-    "how_to_apply": "1. Visit the nearest Common Service Centre (CSC) or register on the self-enrollment portal. 2. Provide Aadhaar card and savings bank details for verification. 3. Calculate initial contribution based on entry age and complete auto-debit setup.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Savings Bank Account Passbook / Jan Dhan Account with IFSC",
-      "Active Mobile Number",
-      "Nominee declaration parameters"
-    ],
-    "official_website_url": "https://maandhan.in"
-  },
-  {
-    "scheme_name": "National Social Assistance Programme (NSAP) - Indira Gandhi National Old Age Pension Scheme",
-    "category": "Finance",
-    "eligibility_criteria": {
-      "age_range": "60 years and above",
-      "income_limit": "Applicant must belong to a household living below the poverty line (BPL) according to central criteria",
-      "gender": "All genders",
-      "occupation": "Aged individuals without sustainable livelihoods or family support structures",
-      "state_specific_rules": "State governments frequently top up the baseline central contribution with matching state funds"
-    },
-    "benefits": "Provides a monthly financial pension of ₹200 for individuals aged between 60 and 79 years, which increases to ₹500 per month once the beneficiary reaches 80 years of age.",
-    "how_to_apply": "1. Apply physically at the local Gram Panchayat or Municipality office, or online via the state's social security portal. 2. Complete the standard NSAP pension application form. 3. Verification is completed by local revenue authorities.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Valid BPL Certificate or Household Survey Data entry proof",
-      "Age proof document (Voter ID/Birth certificate)",
-      "Bank account passbook copy"
-    ],
-    "official_website_url": "https://nsap.nic.in"
-  },
-  {
-    "scheme_name": "Stand-Up India - Credit Guarantee Scheme for Scheduled Tribes",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "Minimum 18 years old",
-      "income_limit": "Based on bank enterprise evaluations, targets greenfield investments",
-      "gender": "All genders (focused on Scheduled Tribe entrepreneurs)",
-      "occupation": "Artisans, traders, or technicians establishing a new manufacturing or trading business structure",
-      "state_specific_rules": "Valid nationwide; the venture must be classified as a greenfield project (first-time corporate footprint)"
-    },
-    "benefits": "Provides dedicated access to institutional funding ranging from ₹10 Lakh to ₹1 Crore with collateral relief through the Credit Guarantee Fund, along with handholding support from government industrial consultants.",
-    "how_to_apply": "1. Open the Stand-Up Mitra portal online. 2. Register under the Scheduled Tribe entrepreneur profile block. 3. Input business plans, identify required project loan amounts, and connect with lead district bank managers.",
-    "required_documents": [
-      "ST Category Caste Certificate issued by an authorized revenue official",
-      "PAN Card and Aadhaar Card",
-      "Detailed Project Report (DPR)",
-      "Partnership deed or incorporation assets (where applicable)",
-      "Last 3 years personal tax parameters (if applicable)"
-    ],
-    "official_website_url": "https://www.standupmitra.in"
-  },
-  {
-    "scheme_name": "National Awards for Outstanding Services in the Field of Prevention of Alcoholism and Substance Abuse",
-    "category": "Health",
-    "eligibility_criteria": {
-      "age_range": "Not applicable for institutions; 18+ for individual social workers",
-      "income_limit": "No income limits, performance and institutional impact-based selection",
-      "gender": "All genders",
-      "occupation": "Institutions, NGOs, de-addiction centers, social workers, and rehabilitation specialists",
-      "state_specific_rules": "Nominations must be vetted and forwarded by State Social Welfare Departments or designated central ministries"
-    },
-    "benefits": "National recognition through citations, trophies, and cash awards ranging up to ₹2 Lakh to incentivize exceptional work in anti-drug advocacy, rehabilitation, and community counseling.",
-    "how_to_apply": "1. Access the dedicated awards/grants portal managed by the Ministry of Social Justice and Empowerment. 2. Complete the comprehensive nomination form detailing field achievements. 3. Upload independent verification reviews and submit online.",
-    "required_documents": [
-      "Registration certificate of the NGO/Institution",
-      "Audited financial logs for the last 3 years",
-      "Annual activity reports detailing addiction recovery impact statistics",
-      "Recommendation letters from local District Magistrates / State Governments"
-    ],
-    "official_website_url": "https://socialjustice.gov.in"
-  },
-  {
-    "scheme_name": "Scheme for Economic Empowerment of DNTs (SEED)",
-    "category": "Education",
-    "eligibility_criteria": {
-      "age_range": "Matches specific sub-component entries (coaching, health, housing frameworks)",
-      "income_limit": "Total annual family income must be ₹2.5 Lakh or less",
-      "gender": "All genders",
-      "occupation": "Belonging to De-notified, Nomadic, and Semi-Nomadic Tribes (DNT) not covered under SC/ST listings",
-      "state_specific_rules": "Applicants must be verified against the state's master list of nomadic and de-notified communities"
-    },
-    "benefits": "Provides free competitive examination coaching for higher education, health insurance under PM-JAY lines, financial support for livelihood cluster formations, and special housing grants for building homes.",
-    "how_to_apply": "1. Apply online via the SEED portal managed by the DWBDNC. 2. Register using your Aadhaar card and create a unique beneficiary ID. 3. Choose the specific benefit vertical (e.g., Free Coaching) and attach required proofs.",
-    "required_documents": [
-      "DNT Community/Caste Certificate from an authorized state official",
-      "Income Certificate for the financial year",
-      "Aadhaar Card",
-      "Educational qualification passing sheets",
-      "Bank account details"
-    ],
-    "official_website_url": "https://dwbdnc.dosje.gov.in"
-  },
-  {
-    "scheme_name": "Pradhan Mantri Dakshta Aur Kushalta Sampann Hitgrahi (PM-DAKSH) Yojana",
-    "category": "Business",
-    "eligibility_criteria": {
-      "age_range": "18 years to 45 years",
-      "income_limit": "No income limit for SC/Safai Karamcharis; annual income must be below ₹3 Lakh for OBCs and below ₹1 Lakh for EBCs",
-      "gender": "All genders",
-      "occupation": "Artisans, waste pickers, weavers, Safai Karamcharis, and historically marginalized occupational groups",
-      "state_specific_rules": "Valid nationwide; candidates can choose skill modules hosted at empanelled central/state training centers"
-    },
-    "benefits": "Free skill development training across multi-tier modules (up-skilling, short-term training, entrepreneurship programs), with a monthly stipend up to ₹1,500 for regular trainees, followed by placement and credit linkage support.",
-    "how_to_apply": "1. Register on the PM-DAKSH mobile application or online portal. 2. Browse available job training modules and regional institutes. 3. Enter personal info, upload documentation, and complete biometric validation profiles.",
-    "required_documents": [
-      "Aadhaar Card",
-      "Caste / Category Certificate issued by a competent authority",
-      "Income Certificate (where applicable for OBC/EBC registration)",
-      "Educational Qualification mark sheets",
-      "Bank Passbook copy"
-    ],
-    "official_website_url": "https://pmdaksh.dosje.gov.in"
   }
 ]
